@@ -3,8 +3,7 @@ This struct is used to attach custom user-processes to the engine to allow for f
 typedef struct Interface
 {
 	/*
-	The (void*) in the arguments is to be typecast
-	to whatever struct for the data that you want to use.
+	The (void*) in the args should point to a struct that will be used for the game.
 	*/
 
 	/*Takes the width and height of the desired window and it's name.*/
