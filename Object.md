@@ -50,7 +50,7 @@ It will be user defined in accordance with the renderer if they choose to write 
 ```c
 void* ptr_custom_data;
 ```
-This points to a custom struct from the user that will enable the engine to read it's data based on whatever the user specifies in the interface structs "special process".
+This points to a custom struct from the user that will enable the engine to read it's data based on whatever the user specifies in the interface structs [```c void (*specialProcess)(void*) ```](https://github.com/btabtab/Sunset-engine/wiki/Interface#member-void-specialprocessvoid).
 
 ***
 
